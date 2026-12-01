@@ -41,6 +41,15 @@
 .hero p{margin:9px auto!important}.hero .row{margin-top:9px!important}
 .hero-gallery{margin-top:7px!important;gap:8px!important}.hero-gallery img{height:165px!important;object-fit:contain!important}
 @media(max-width:640px){.hero-content{padding:12px 9px!important}.hero-gallery img{height:135px!important}}
+/* Desktop navigation: show above content instead of covering hero photographs */
+@media (min-width: 641px) {
+  body { display:flex; flex-direction:column; }
+  header { order:0; }
+  nav.bottom { order:1; position:static; left:auto; right:auto; bottom:auto; transform:none; width:100%; max-width:880px; margin:0 auto; border:1px solid var(--line); border-top:0; border-radius:0 0 14px 14px; box-shadow:0 4px 14px #183e2b0d; padding:8px 12px; }
+  nav.bottom button { flex-direction:row; justify-content:center; gap:7px; font-size:13px; padding:9px 6px; }
+  nav.bottom button .ico { font-size:19px; }
+  main { order:2; width:100%; padding-bottom:35px; }
+}
 </style></head><body>
 <header><div class="top"><div><span class="brand"><span class="brand-mark">↻</span>GoodLoop</span><div class="small">Give what you don’t need. Find what you do.</div></div><button id="account-button" class="btn primary" type="button" onclick="openAccount()">Sign in / Create account</button></div></header>
 <main>
